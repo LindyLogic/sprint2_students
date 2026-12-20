@@ -107,7 +107,7 @@ None. BIXI open data and Open-Meteo carry no personal information. If rides came
 
 ## AI use disclosure
 
-I used Claude (AI assistant) during this sprint. It explained concepts, diagnosed errors, and wrote the code changes listed above, which are marked `# AI-assisted`. It also drafted the README, decisions, limitations and summary from my answers and results; I reviewed and edited them. I can explain every change.
+I used Claude during this sprint. It explained concepts, diagnosed errors,which are marked. It also drafted the README, decisions, limitations and summary from my answers and results; I reviewed and edited them. I can explain every change.
 
 ## Data licences
 
